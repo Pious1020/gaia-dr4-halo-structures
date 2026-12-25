@@ -1,0 +1,28 @@
+{
+  "title": "Gaia DR4 outer-halo RR Lyrae streams (L, S, Q) and faint halo satellite candidates (A, plus CCATS_2923/825/2992 characterization) (unrefereed candidates)",
+  "upload_type": "software",
+  "description": "<p>Archival discovery and characterization of seven outer-halo stellar structures in ESA Gaia DR4 (including |b| &lt; 20 deg): two streams with no prior report found (<b>L</b>, Lyra-Vulpecula RR Lyrae stream at 54-84 kpc; <b>S</b>, cold thin Centaurus stream at ~14-18 kpc), one probable thin RR Lyrae filament (<b>Q</b>, Aquarius, ~94-100 kpc, at the western edge of the Pisces Plume), one unlisted faint satellite candidate (<b>A</b>, Cepheus, ~59 kpc), and outer-halo satellite characterizations of three objects first detected as preliminary open-cluster candidates in CCATS I (arXiv:2612.39517, Hunt et al., 23 Dec 2026): <b>B</b> (CCATS_2923, ~47 kpc), <b>C</b> (CCATS_825, ~90-95 kpc, 3 RRL), and <b>D</b> (CCATS_2992, ~62-69 kpc, 3 RRL).</p><p><b>Status: unrefereed candidates, no follow-up spectra yet.</b> L's 3-giant RV match is withdrawn pending optical spectroscopy because Huson+2025 gives [Fe/H] ~ -1.2 vs -2.04 for L's RRL. Independent Pan-STARRS1 data confirm L (29/29) and Q (4/4 RRab in Sesar+17, DM 19.85-19.91). Prior-claim checks cleared NASA ADS full text, Skydex (2,382 entries), rubin.community, and Dec 2026 astro-ph.GA on 24 Dec 2026; SIMBAD was down (CDS outage; CfA mirror timed out).</p><p>Analysis carried out with AI agents (Claude, Anthropic; Gemini, Google Antigravity) under the author's direction using public Gaia DR4, Pan-STARRS1, SkyMapper DR4, and AllWISE archives.</p>",
+  "creators": [
+    {
+      "name": "Singh, Piousvir"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "Gaia DR4",
+    "stellar streams",
+    "RR Lyrae",
+    "Milky Way halo",
+    "ultra-faint dwarf galaxies",
+    "Pan-STARRS1",
+    "archival"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2612.39517",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it alongside ESA Gaia DR4, Pan-STARRS1, SkyMapper DR4, and CCATS I (arXiv:2612.39517) for B/C/D."
+title: "Gaia DR4 outer-halo RR Lyrae streams (L, S, Q) and faint halo satellite candidates (A, plus CCATS_2923/825/2992 characterization)"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Piousvir"
+license: MIT
+date-released: "2026-12-24"
+version: "0.1.0"
+keywords:
+  - Gaia DR4
+  - stellar streams
+  - RR Lyrae
+  - Milky Way halo
+  - satellite galaxies
+  - archival
+abstract: "Archival discovery and characterization of outer-halo streams (L, S, Q) and faint satellite candidates (A, plus B/CCATS_2923, C/CCATS_825, D/CCATS_2992) in Gaia DR4. Unrefereed; no follow-up spectra yet. AI-assisted analysis on public archives."
